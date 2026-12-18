@@ -6,7 +6,7 @@
   "sonarUrl": "https://sonar.andregoepel.dev/",
   "project": "marten-configuration",
   "serverId": "AA2DD71C-AaFDycIuQLOXJXX6YWNZ",
-  "toolRevision": "896603099b65d81e1ec0ed676c1f126cb8fad89b",
+  "toolRevision": "2064e0678ec1a956cf52618797feb5ec1428d689",
   "baselineAnalysisId": "3e828163-c462-471e-a9cf-8efe5e05bb74",
   "maximumRunAgeMinutes": 120,
   "evidenceLifetimeMinutes": 60,
@@ -210,7 +210,7 @@
     {
       "id": 320152365,
       "path": ".github/workflows/ci.yml",
-      "fileSha256": "1b5e9df880739851d19d3045784e2507b9fd0dcad217376fd84052a69fb3024a",
+      "fileSha256": "e5da55d10cc9713bccac012df508355c64c7d827dd43f398876457c82e754370",
       "sharedPath": "andregoepel/workflows/.github/workflows/ci-library.yml@752a04b788fd1cdb41e810ab62c184fe141d240a",
       "sharedSha": "752a04b788fd1cdb41e810ab62c184fe141d240a",
       "jobs": {

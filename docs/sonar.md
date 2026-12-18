@@ -21,7 +21,7 @@ Baseline approval does not activate publishing or complete the migration.
 
 One production library, 10 unit tests and 11 PostgreSQL-backed integration tests. The integration project consumes the existing AndreGoepel.Marten.Testing 1.2.7 package; no dependency release is required.
 
-The SDK is selected exactly by global.json (10.0.402); CSharpier 1.3.0 remains the
+The SDK is selected exactly by global.json (11.0.101); CSharpier 1.3.0 remains the
 formatting authority. Existing test projects already use Microsoft.Testing.Platform.
 SonarScanner 12.0.0 and dotnet-coverage 18.12.0 are pinned. The shared analysis and
 publication verifier use immutable revision
@@ -31,7 +31,7 @@ adds no Sonar/GitHub client or upload adapter.
 
 ## Local verification
 
-Use .NET SDK 10.0.402, PowerShell 7, Git and Docker with Linux containers. The test
+Use .NET SDK 11.0.101, PowerShell 7, Git and Docker with Linux containers. The test
 fixtures create their own pinned PostgreSQL containers and clean them up through
 Testcontainers. Docker must also be available to child test processes during the
 coverage run; a passing unit-only run does not cover the integration project.
