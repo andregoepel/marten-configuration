@@ -10,4 +10,4 @@ jobs:
   ci:
     uses: andregoepel/workflows/.github/workflows/ci-library.yml@752a04b788fd1cdb41e810ab62c184fe141d240a
     with:
-      dotnet-version: '10.0.402'
+      dotnet-version: "11.0.101"
