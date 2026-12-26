@@ -109,3 +109,8 @@ Die fehlenden historischen Ein-Tages-Archive bleiben eine ausdrücklich dokument
 Lücke. Die vorgesehene Aufbewahrung wird im Review auf 90 Tage abgestimmt; Gültigkeit
 und Sicherheitsprüfungen bleiben unverändert. Maßgeblich sind
 [Archivprotokoll und Grenzen](nuget-evidence-archive.md). Keine Veröffentlichung.
+
+## Versions without a package
+
+- `v2.0.1` (2026-12-26): the evidence receipt expired before `nuget-publish` was approved. Nothing was
+  uploaded; `v2.0.2` contains the same changes.
